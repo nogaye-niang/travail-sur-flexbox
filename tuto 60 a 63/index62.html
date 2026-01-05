@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Les formulaires</title>
+        <meta charset="utf-8">
+    </head>
+    <body>
+        <h1>Les formulaires</h1>
+        <form method="post" action="traitement.php">
+            <label for="prenom">Entrer votre prenom</label>
+            <input type="text" id="prenon" autocomplete="on" placeholder="Ex: Niang"><br><br>
+
+
+            <label for="nom">Entrer votre nom</label>
+            <input type="text"  name="nom"  id="nom"  autofocus="autofocus"><br><br>
+
+            <label for="nombre">Choisissez un nombre entre 1 et 10</label>
+            <input type="number" name="nombre" id="nombre" min="1" max="10"><br><br>
+            
+            
+            <input type="submit" value="Envoyer">
+        </form>
+    </body>
+</html>

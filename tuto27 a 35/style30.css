@@ -1,0 +1,22 @@
+body{
+    font-family: 'Opan Sans' sans-serif;
+}
+h1{
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-shadow: 0px 4px 3px teal;
+}
+.p1{
+   text-transform: lowercase;
+   text-shadow: 3px -3px 4px #444;
+}
+.p2{
+    text-transform: capitalize;
+    text-decoration: line-through;
+    text-shadow: -3px 3px 4px blue;
+}
+a{
+    text-decoration: none;
+}
+

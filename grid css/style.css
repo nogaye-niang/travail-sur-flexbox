@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+div{
+    border: 1px solid #ccc;
+    border-color: #999;
+}
+.grid{
+    display: grid;
+    grid-template: auto / repeat(12, 1fr);
+}
+.col3{
+    grid-column-end: span 3;
+}
+.col2{
+    grid-column-end: span 2;
+}
+.col8{
+    grid-column-end: span 8;
+}
+.col3, .col2, .col8{
+    grid-column-end: span 12;
+}

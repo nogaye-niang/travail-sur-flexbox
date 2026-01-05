@@ -1,0 +1,13 @@
+body{
+    font-family:' Open Sans' sans-serif;
+}
+.div1{
+    height: 400px;
+    width: 500px;
+    background-color: #088;
+}
+.p1{
+    height: 100px;
+    width: 400px;
+    background-color: #fA0;
+}

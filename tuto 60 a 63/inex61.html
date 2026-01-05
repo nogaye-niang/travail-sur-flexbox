@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Les formulaires</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style61.css">
+    </head>
+    <body>
+        <h1>Les formulaires</h1>
+        <form method="post" action="traitement.php">
+            <label for="prenom">Entrer votre prenom</label>
+            <input type="text" id="prenon" name="prenom"><br><br>
+
+
+            <label for="prez"> Une petite presentation ?</label>
+            <textarea id="prez" name="presentation"></textarea><br><br>
+
+            <label for="pass">Entrer un mot de passe</label>
+            <input type="password" id="pass"  name="pass"><br>
+
+            <label for="naissance">Votre date de naissance</label>
+            <input type="date" id="naissance" name="naissance"><br><br>
+
+            <label for="email">ENtrer votre adresse email</label>
+            <input type="email" id="email" name="email"><br><br>
+
+            <label for="site">Entre votre site</label>
+            <input type="url" id="site" name="site"><br><br>
+
+            <label for="tel">Entrer un numero</label>
+            <input type="numero" id="tel" name="tel"><br><br>
+
+                      Homme et Famme ? <br><br>
+            <input type="radio" id="homme" name="sexe" value="homme">
+            <label for="homme">Un homme</label><br><br>
+            <input type="radio" id="femme" name="sexe" value="femme">
+            <label for="femme">Une femme</label><br><br>
+
+            Majeur ou mineur ? <br><br>
+            <input type="radio" id="mineur" name="age" value="mineur">
+            <label for="mineur">Mineur</label><br><br>
+            <input type="radio" id="majeur" name="age" value="majeur">
+            <label for="majeur">Majeur</label><br><br>
+
+                Quel(s) sport(s) pratiquez  vous ?<br><br>
+            <input type="checkbox" name="sport" value="natation" id="natation">
+            <label for="natation">Natation</label><br><br>
+            <input type="checkbox" name="sport" value="course" id="course">
+            <label for="course">Course a pied</label><br><br>
+            <input type="checkbox" name="sport" value="velo" id="velo">
+            <label for="velo">Velo</label><br><br>
+
+                ou habitez vous ?<br><br>
+            <select name="pays">
+                <optgroup label="senegal">
+                    <option value="Dakar">Dakar</option>
+                    <option value="Kolda">Kolda</option>
+                </optgroup>
+                <optgroup label="Europe">
+                    <option value="France">Freance</option>
+                    <option value="Belgique">Belgique</option>
+                </optgroup>
+                <optgroup label="Amerique">
+                    <option value="Canada">Canada</option>
+                </optgroup>
+                <optgroup label="Afrique"></optgroup>
+                    <option value="Maroc">Maroc</option>
+                    <option value="Tunisie">Tunisie</option>
+                    <option value="Algerie">Algerie</option>
+                    <option value="Togo">Togo</option>
+            </select>
+            <br><br>
+            <input type="submit" value="Envoyer">
+        </form>
+    </body>
+</html>

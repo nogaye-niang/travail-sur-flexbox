@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>TP form</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <form action="">
+            <h1>Postuler</h1>
+            <fieldset>
+                <legend><span class="number">1</span>Identification</legend>
+                <label for="name">Nom:</label>
+                <input type="text" id="name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email">
+
+                <label for="password">Mot de passe:</label>
+                <input type="password" id="password">
+
+                <label for="name">Nom:</label>
+                <input type="text" id="name">
+
+                
+                <label for="">Statut</label>
+                <div class="status">
+                <input type="radio"  name="status" id="minor" value="minor">
+                <label for="minor">Mineur</label>
+                 <input type="radio"  name="status" id="major" value="major">
+                 <label for="major">Majeur</label>
+                 </div>
+            </fieldset>
+
+             <fieldset>
+                <legend><span class="number">2</span>Profil</legend>
+                <label for="bio">Biographie:</label>
+                <textarea name="" id="bio"></textarea>
+
+                <label for="job">Specialite:</label>
+                <select name="" id="job">
+                    <optgroup label="Web">
+                        <OPtion value="front">Frontend</OPtion>
+                        <OPtion value="php">PHP</OPtion>
+                        <OPtion value="python">Python</OPtion>
+                        <OPtion value="rails">Ruby on rails</OPtion>
+                    </optgroup>
+                    <optgroup label="Mobile">
+                        <OPtion value="androi">Adroid</OPtion>
+                        <OPtion value="ios">IOS</OPtion>
+                        <OPtion value="mobile_designer">comcepteur mobile</OPtion>
+                    </optgroup>
+                    <optgroup label="Business">
+                        <OPtion value="         entreprise">Possede une entreprise</OPtion>
+                        <OPtion value="frelancer">Freelancer</OPtion>
+                    </optgroup>
+                </select>
+                <label for="">Centre d'interet</label>
+                <input type="tcheckbox" name="" id="sport" value="sport">
+                <label class="light" for="sprot">Sport</label>
+                <input type="checkbox" name="" id="dance" value="dence">
+                <label class="light" for="dence">Dence</label>
+                <input type="checkbox" name="" id="tourism" value="tourism">
+                <label class="light" for="tourism">Tourisme</label>
+            </fieldset>
+
+            <button type="submit">Postuler</button>
+        </form>
+    </body>
+</html>

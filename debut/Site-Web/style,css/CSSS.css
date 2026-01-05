@@ -1,0 +1,38 @@
+body{
+background-color:rgba(191,191,191,0.5);/* Gris
+avec transparence de 0.5 */
+}
+/*bloc de corps de la page contenant toutes les données*/
+#corps{
+width:80%;
+height:100%;
+background-color: #FFFFFF; /*Girs */
+margin:auto;
+border-radius:10px 10px; /*Bordures arrondies*/
+border:2px solid rgb(214,16,5);
+}
+/*Nom de l'ecole*/
+header div h2{
+    display:inline-block;
+    font-family:"Trebuchet MS", Arial, Helvetica, sansserif;
+    color:#14237e; /*Le bleu du logo*/
+    font-weight:lighter; /*Rendre l'écriture fine*/
+    margin-left:50px;/*Marge exterieure de gauche*/
+    }
+    /*Titre de bienvenue*/
+    header h1{
+    font-family:"Trebuchet MS", Arial, Helvetica, sansserif;
+    color:rgba(255,255,255,1);/*#14237e; Le bleu du logo*/
+    font-weight:bold; /*Rendre l'écriture fine*/
+    font-size:26px;
+    text-align:center;
+    text-shadow:0px 1px 2px #FFFFFF;
+    }
+    /*Slogan*/
+    header h3{
+    font-family:"Trebuchet MS", Arial, Helvetica, sansserif;
+    color:rgba(214,16,5,0.9);/*#14237e; Le bleu du logo*/
+    font-style:italic; /*Rendre l'écriture italique*/
+    font-size:16px;
+    text-align:center;
+    }

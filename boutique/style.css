@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    box-sizing: border-box;
+}
+.div{
+    margin-left: 50px;
+}
+.div ul{
+    display: flex;
+}
+li{
+    list-style-type: none;
+}
+.div image{
+    display: flex;
+    margin-right: 100px;
+    align-items: center;
+    gap: 20px;
+}
+.icone{
+    display: flex;
+    align-items: center;
+}
+.div ul li{
+    color: #3b3e53;
+    text-decoration: none;
+    font-size: 15px;
+    text-align: center;
+}
+.div .icone a{
+    color: #3b3e53;
+}
+.containe{
+    idth: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+}
+.image1{
+    grid-area: image1;
+    background-image: url(image/image1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 220px;
+}
